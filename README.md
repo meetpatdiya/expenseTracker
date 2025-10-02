@@ -11,8 +11,8 @@ A simple and user-friendly Expense Tracker built with **React** that helps you m
 - ⚡ Built with React hooks (useState, useEffect)  
 - 🎨 Clean and responsive UI  
 
----
-
+## 🌍 Deployment
+You can try the live app here:[https://expense-tracker-gold-six.vercel.app/]
 ## 🛠️ Tech Stack
 - **React** (Vite )  
 - **CSS** (for styling)  
